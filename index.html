@@ -3,60 +3,201 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Elie Kassis</title>
-<meta name="description" content="Elie Kassis - Technical trainer for Microsoft 365, GitHub and Azure AI.">
+<title>Elie Kassis — Microsoft Certified Trainer &amp; IT Leader</title>
+<meta name="description" content="Elie Kassis — Microsoft Certified Trainer, curriculum builder and Regional IT Group Manager with 30+ years in IT, security and education.">
 <style>
-:root { --ink:#1f2328; --muted:#59636e; --line:#d1d9e0; --accent:#0969da; --bg:#ffffff; --soft:#f6f8fa; }
-* { box-sizing: border-box; }
-body { margin:0; font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-.wrap { max-width: 760px; margin: 0 auto; padding: 64px 24px 48px; }
-header { display:flex; gap:24px; align-items:center; margin-bottom:40px; }
-header img { width:96px; height:96px; border-radius:50%; border:1px solid var(--line); }
-h1 { font-size:2rem; margin:0; line-height:1.2; }
-.role { color:var(--muted); margin:6px 0 0; font-size:1.05rem; }
-h2 { font-size:1.1rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); border-bottom:1px solid var(--line); padding-bottom:6px; margin:40px 0 16px; }
-.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:12px; }
-.card { background:var(--soft); border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
-.card strong { display:block; }
-.card span { color:var(--muted); font-size:.92rem; }
-ul { padding-left:20px; margin:0; }
-a { color:var(--accent); text-decoration:none; }
-a:hover { text-decoration:underline; }
-.links { display:flex; gap:20px; flex-wrap:wrap; }
-footer { margin-top:56px; color:var(--muted); font-size:.85rem; text-align:center; }
-@media (max-width:520px){ header { flex-direction:column; text-align:center; } }
+:root{--bg:#0b0f1a;--panel:#121829;--panel2:#171f35;--line:#243050;--ink:#e8ecf6;--muted:#9aa6c2;--a1:#7c5cff;--a2:#22d3ee;--a3:#34d399}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Inter,-apple-system,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--a2);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,15,26,.75);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-weight:700;letter-spacing:.02em}
+.logo span{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav ul{display:flex;gap:22px;list-style:none;font-size:.92rem}
+nav ul a{color:var(--muted)}
+nav ul a:hover{color:var(--ink)}
+.hero{position:relative;overflow:hidden;padding:110px 0 90px}
+.hero:before{content:"";position:absolute;inset:-40% -10% auto auto;width:640px;height:640px;background:radial-gradient(circle,rgba(124,92,255,.35),transparent 65%);filter:blur(10px)}
+.hero:after{content:"";position:absolute;left:-180px;bottom:-260px;width:560px;height:560px;background:radial-gradient(circle,rgba(34,211,238,.22),transparent 65%)}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.82rem;color:var(--muted);background:rgba(255,255,255,.03)}
+.tag b{color:var(--a3)}
+h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;margin:22px 0 14px;letter-spacing:-.02em}
+h1 .grad{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.2rem;color:var(--muted);max-width:680px}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:10px;font-weight:600;font-size:.95rem}
+.btn.primary{background:linear-gradient(90deg,var(--a1),#5b8cff);color:#fff}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.stat b{display:block;font-size:2rem;line-height:1.1;background:linear-gradient(90deg,var(--ink),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:.88rem}
+section{padding:80px 0;border-top:1px solid var(--line)}
+.eyebrow{color:var(--a2);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+h2{font-size:2rem;margin:6px 0 30px;letter-spacing:-.01em}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:#3a4a78}
+.card h3{font-size:1.08rem;margin-bottom:8px}
+.card p,.card li{color:var(--muted);font-size:.95rem}
+.card ul{padding-left:18px}
+.icon{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;margin-bottom:14px;font-size:1.2rem;background:linear-gradient(135deg,rgba(124,92,255,.25),rgba(34,211,238,.18));border:1px solid var(--line)}
+.timeline{position:relative;padding-left:28px}
+.timeline:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--a1),var(--a2),transparent)}
+.item{position:relative;margin-bottom:22px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+.item:before{content:"";position:absolute;left:-28px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--a1)}
+.item .when{float:right;color:var(--a2);font-size:.85rem;font-weight:600}
+.item h3{font-size:1.05rem}
+.item .org{color:var(--muted);font-size:.92rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:8px 14px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);font-size:.88rem}
+.cert{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.cert span{color:var(--muted);font-size:.85rem}
+.course{border-left:3px solid var(--a1)}
+.course b{display:block;color:var(--a2);font-size:.85rem;letter-spacing:.06em}
+.contact{text-align:center;background:linear-gradient(135deg,rgba(124,92,255,.15),rgba(34,211,238,.08));border:1px solid var(--line);border-radius:20px;padding:50px 24px}
+.contact p{color:var(--muted);max-width:560px;margin:0 auto 24px}
+footer{padding:30px 0;color:var(--muted);font-size:.85rem;text-align:center}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr 1fr}nav ul{display:none}}
+@media(max-width:560px){.g2,.g3{grid-template-columns:1fr}.item .when{float:none;display:block}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-<img src="https://avatars.githubusercontent.com/u/15141136?v=4" alt="Elie Kassis">
-<div>
-<h1>Elie Kassis</h1>
-<p class="role">Technical Trainer &middot; Microsoft 365 Copilot &middot; GitHub &middot; Azure AI</p>
-</div>
-</header>
-<h2>About</h2>
-<p>I help teams get real value from modern cloud and AI tools. I deliver hands-on training on Microsoft 365 Copilot, GitHub and Azure AI, turning new features into practical, everyday workflows.</p>
-<h2>Courses I deliver</h2>
-<div class="grid">
-<div class="card"><strong>MS-4018</strong><span>Microsoft 365 Copilot</span></div>
-<div class="card"><strong>AI-901</strong><span>Azure AI fundamentals</span></div>
-<div class="card"><strong>GH-900</strong><span>GitHub Foundations</span></div>
-<div class="card"><strong>GH-100</strong><span>GitHub Administration</span></div>
-<div class="card"><strong>GH-200</strong><span>GitHub Actions</span></div>
-<div class="card"><strong>GH-300</strong><span>GitHub Copilot</span></div>
-</div>
-<h2>Skills</h2>
+
+<nav><div class="wrap">
+<div class="logo">Elie <span>Kassis</span></div>
 <ul>
-<li>Microsoft 365 Copilot, Copilot Chat and agents</li>
-<li>GitHub Actions, CI/CD and GitHub Copilot</li>
-<li>GitHub administration and security</li>
-<li>Azure AI services</li>
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#training">Training</a></li>
+<li><a href="#certs">Certifications</a></li>
+<li><a href="#contact">Contact</a></li>
 </ul>
-<h2>Contact</h2>
-<p class="links"><a href="https://github.com/ElieKassis">GitHub</a></p>
-<footer>&copy; 2026 Elie Kassis</footer>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<span class="tag"><b>&#9679;</b> Regional IT Group Manager &middot; Microsoft Certified Trainer</span>
+<h1>Turning technology into<br><span class="grad">skills that last.</span></h1>
+<p class="lead">Microsoft Certified Trainer, curriculum builder and IT leader with 30+ years across programming, IT management, digital transformation, GRC, cybersecurity and accreditation in Lebanon, KSA and the UAE.</p>
+<div class="cta">
+<a class="btn primary" href="#training">See what I teach</a>
+<a class="btn ghost" href="#experience">My experience</a>
 </div>
+<div class="stats">
+<div class="stat"><b>30+</b><span>years in IT &amp; education</span></div>
+<div class="stat"><b>3</b><span>countries led: Lebanon, KSA, UAE</span></div>
+<div class="stat"><b>15+</b><span>certifications &amp; credentials</span></div>
+<div class="stat"><b>2&times;</b><span>JCI hospital accreditations supported</span></div>
+</div>
+</div></header>
+
+<section id="about"><div class="wrap">
+<div class="eyebrow">About</div>
+<h2>Leader, builder, educator</h2>
+<div class="grid g3">
+<div class="card"><div class="icon">&#9881;</div><h3>IT leadership &amp; transformation</h3><p>Leading regional IT operations and digital transformation, planning 3&ndash;5 year roadmaps aligned with strategy, and running several complex projects alongside daily operations.</p></div>
+<div class="card"><div class="icon">&#128737;</div><h3>Security, GRC &amp; infrastructure</h3><p>Designing Tier-IV data centers, networks and cloud servers, applying governance and security frameworks, running penetration tests and ensuring compliance.</p></div>
+<div class="card"><div class="icon">&#127891;</div><h3>Training &amp; curriculum</h3><p>Designing and delivering courses, workshops and train-the-trainer programs for universities, technical schools and organizations such as Africell.</p></div>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="eyebrow">Experience</div>
+<h2>Career journey</h2>
+<div class="timeline">
+<div class="item"><span class="when">2025 &ndash; Present</span><h3>Regional IT Group Manager</h3><div class="org">BATCO Group &middot; Lebanon, KSA (NEOM / Trojena), UAE</div></div>
+<div class="item"><span class="when">2022 &ndash; 2025</span><h3>Content Development &amp; Project Manager &middot; MCT &middot; SME</h3><div class="org">INATCO</div></div>
+<div class="item"><span class="when">2022 &ndash; 2024</span><h3>Technical Services Manager</h3><div class="org">EXEO</div></div>
+<div class="item"><span class="when">2015 &ndash; 2022</span><h3>IT Manager</h3><div class="org">Mount Lebanon Hospital</div></div>
+<div class="item"><span class="when">2008 &ndash; 2015</span><h3>Lead Technical Support Specialist &amp; IT Workshops Facilitator</h3><div class="org">American Community School</div></div>
+<div class="item"><span class="when">2004 &ndash; 2008</span><h3>IT Manager &amp; Lecturer, Engineering Faculty</h3><div class="org">Antonine University</div></div>
+<div class="item"><span class="when">2004 &ndash; Present</span><h3>Lecturer &middot; Projects Coordinator &amp; Supervisor</h3><div class="org">IPNET &mdash; Institut P&eacute;dagogique National de l&rsquo;Enseignement Technique &middot; Jury member, official License Technique exams</div></div>
+<div class="item"><span class="when">Founder</span><h3>Founder &amp; Member</h3><div class="org">WARD &mdash; Welfare Association for Research and Development (Education NGO) &middot; IT curricula, teacher manuals, textbooks and TOTs</div></div>
+<div class="item"><span class="when">1994 &ndash; 2004</span><h3>Programming, IT &amp; Training</h3><div class="org">Various institutions</div></div>
+</div>
+</div></section>
+
+<section id="achievements"><div class="wrap">
+<div class="eyebrow">Highlights</div>
+<h2>Projects delivered from study to close, including bidding</h2>
+<div class="grid g2">
+<div class="card"><h3>Infrastructure &amp; smart building</h3><ul><li>Tier-IV data center, network, Wi-Fi, physical, virtual and cloud servers</li><li>IP telephony, CCTV, queuing, digital signage, access control, nurse call, BMS</li><li>Redundancy and high availability for business continuity</li></ul></div>
+<div class="card"><h3>Cybersecurity</h3><ul><li>NAC, IPS, spam, web filtering and traffic shaping</li><li>Security policies, penetration tests and vulnerability fixes</li><li>Security awareness programs for staff</li></ul></div>
+<div class="card"><h3>Healthcare systems integration</h3><ul><li>ERP/HIS upgrade and new EMR</li><li>AGFA radiology and VARIAN radiotherapy upgrades</li><li>Abbott AlinIQ lab middleware (5 modules) with minimal downtime</li></ul></div>
+<div class="card"><h3>Standards &amp; digitalization</h3><ul><li>JCI accreditation (twice) and Middle States accreditation</li><li>HR integration with access control, email, parking, EMR and LDAP</li><li>Document management and paperless initiatives</li></ul></div>
+</div>
+</div></section>
+
+<section id="training"><div class="wrap">
+<div class="eyebrow">Training</div>
+<h2>Courses I deliver</h2>
+<div class="grid g3">
+<div class="card course"><b>MS-4018</b><h3>Microsoft 365 Copilot</h3></div>
+<div class="card course"><b>AI-901</b><h3>Azure AI Fundamentals</h3></div>
+<div class="card course"><b>GH-900</b><h3>GitHub Foundations</h3></div>
+<div class="card course"><b>GH-100</b><h3>GitHub Administration</h3></div>
+<div class="card course"><b>GH-200</b><h3>GitHub Actions</h3></div>
+<div class="card course"><b>GH-300</b><h3>GitHub Copilot</h3></div>
+</div>
+<h2 style="margin-top:56px">Courses I developed</h2>
+<div class="grid g2">
+<div class="card"><h3>Google Distributed Cloud (air-gapped)</h3><p>Security Operations &amp; Infrastructure Fundamentals</p></div>
+<div class="card"><h3>Microsoft 365 Copilot &amp; Copilot Studio</h3><p>Plus Copilot in Word, Excel, PowerPoint, OneNote and Teams &ndash; tips &amp; tricks</p></div>
+<div class="card"><h3>AI Transformation &amp; Change Management</h3><p>Microsoft</p></div>
+<div class="card"><h3>Power BI</h3><p>Desktop, Advanced and Copilot integration</p></div>
+<div class="card"><h3>Power Platform</h3><p>Power Automate (AI Builder), Power Apps, Power Query</p></div>
+<div class="card"><h3>SharePoint Online</h3><p>Fundamentals &amp; Advanced</p></div>
+<div class="card"><h3>Microsoft 365 productivity</h3><p>OneNote, Forms, Planner</p></div>
+<div class="card"><h3>Office Advanced</h3><p>Excel and Word levels 1&ndash;3, PowerPoint Advanced</p></div>
+<div class="card"><h3>Web design</h3><p>HTML, CSS and JavaScript</p></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<div class="eyebrow">Skills</div>
+<h2>What I bring</h2>
+<div class="chips">
+<span class="chip">Instructional design</span><span class="chip">Curriculum development</span><span class="chip">Train-the-trainer</span><span class="chip">Facilitation</span><span class="chip">Needs assessment</span><span class="chip">Assessment &amp; feedback</span><span class="chip">Project management</span><span class="chip">Team building</span><span class="chip">Change management</span><span class="chip">Budget management</span><span class="chip">IT strategy</span><span class="chip">Digital transformation</span><span class="chip">GRC</span><span class="chip">Accreditation (JCI, Middle States)</span><span class="chip">Mentoring</span><span class="chip">Cybersecurity</span><span class="chip">Microsoft 365 &amp; Copilot</span><span class="chip">Power Platform</span><span class="chip">Azure</span><span class="chip">GitHub</span><span class="chip">Virtualization</span><span class="chip">Networking</span>
+</div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+<div class="eyebrow">Credentials</div>
+<h2>Certifications</h2>
+<div class="grid g2">
+<div class="cert">Microsoft Certified Trainer (MCT)<span>Microsoft</span></div>
+<div class="cert">Developing Solutions for Microsoft Azure<span>2024</span></div>
+<div class="cert">Power Automate RPA Developer<span>2024</span></div>
+<div class="cert">Power BI Data Analyst Associate<span>2022</span></div>
+<div class="cert">Power Platform Functional Consultant<span>2022</span></div>
+<div class="cert">Certified Information Systems Auditor (CISA)<span>2019</span></div>
+<div class="cert">Securing SQL Server &amp; Hybrid Environment<span>2017</span></div>
+<div class="cert">Lean Six Sigma Green Belt<span>2016</span></div>
+<div class="cert">Certified Ethical Hacker (CEH)<span>2015</span></div>
+<div class="cert">PECB Certified ISO Foundation<span>2015</span></div>
+<div class="cert">Agile Project Management Foundation &amp; Practitioner<span>2013</span></div>
+<div class="cert">VMware Design Workshop &amp; ICM v5.0<span>2012</span></div>
+<div class="cert">ITIL V3 Foundation &amp; Service Operation<span>2010</span></div>
+<div class="cert">Cisco CCNA<span>2007</span></div>
+<div class="cert">DEST in Business Computing, CNAM<span>2004</span></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="contact">
+<div class="eyebrow">Contact</div>
+<h2>Let&rsquo;s work together</h2>
+<p>Training, curriculum development or IT leadership &mdash; reach out and let&rsquo;s talk. I work in Arabic, English and French.</p>
+<a class="btn primary" href="https://github.com/ElieKassis">GitHub profile</a>
+</div>
+</div></section>
+
+<footer>&copy; 2026 Elie Kassis &middot; Built with GitHub Pages</footer>
+
 </body>
 </html>
